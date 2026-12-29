@@ -23,19 +23,18 @@ window.FMD = {
     /* true → the gate offers a discreet "let me in anyway" link (handy for you).
        false → strictly phone and tablet only: no way past it on a laptop. */
     desktopBypass: true,
-    herName:       "Meri Jaan",        // her name (used in the secret room & calendar)
-    herNickname:   "Baby",             // what the site calls her most often
-    myName:        "Yours, always",    // how you sign everything. put your name here: "— Aarav"
+    herName:       "Payal",        // her name (used in the secret room & calendar)
+    herNickname:   "Mera Bachaww",             // what the site calls her most often
+    myName:        "Vineet",    // how you sign everything. put your name here: "— Aarav"
     herInitial:    "♡",
     myInitial:     "♡",
-    birthday:      "02-14",            // MM-DD  → set her real birthday
-    anniversary:   "11-09",            // MM-DD  → the day you count from
-    startedYear:   2024                // year you started counting
+    birthday:      "06-12",            // MM-DD  → set her real birthday
+    anniversary:   "12-25",            // MM-DD  → the day you count from
+    startedYear:   2026                // year you started counting
   },
 
   /* ─────────────── 2. PET NAMES (used everywhere, never spammy) ─────────────── */
-  petNames: ["Baby", "Babe", "Darling", "Sweetheart", "Meri Jaan", "Rasmalai",
-             "My Love", "Princess", "Pretty Girl", "My Favourite Human"],
+  petNames: ["Baby, Babe, Babygirl, Darling, Sweetheart, My Love, My Princess, Pretty Girl, Gorgeous, Angel Face, Meri Jaan, Jaanu, Jaaneman, Shona, Sona, Rasmalai, Gulabo, Mishti, Jalebi, Ladoo, Meri Shehzadi, Meri Rani, My Queen, My Goddess, My Muse, My Juliet, My Aphrodite, My Venus, Pookie, Pookie Bear, Cutie Pie, Honeybun, Cupcake, Muffin, Marshmallow, Bunny, Bunnyboo, Peachy, Pumpkin, Sugarplum, Buttercup, Strawberry, Sweet Pea, Dollface, Baby Bear, Snugglebug, Cuddlebug, Lovebug, Bubbles, Sunshine, Moonlight, My Moon, My Star, My Universe, My World, My Everything, My Forever, My Heartbeat, My Safe Place, My Home, My Happiness, My Favourite Human, My Favourite Girl, My Favourite Distraction, My Biggest Weakness, My Pretty Obsession, My Sweet Addiction, My Little Trouble, Trouble Maker, Miss Attitude, Drama Queen, Naughty Girl, Little Menace, Heartbreaker, Miss Irresistible, Gorgeous Trouble, My Pretty Trouble, Sexy Girl, Hot Stuff, Miss Perfect, Princess Trouble, My Sweet Menace, My Little Chaos, Silly Goose, Goofball, Sleepyhead, Grumpy Bear, Tiny Terror, Little Monster, Cookie, Donut, Cheesecake, Pudding, Choco Pie, Sweet Potato, Dumpling, Nugget, My Precious Girl, My Dream Girl, My One and Only, My Soulmate, My Beloved, My Dearest, My Darling Girl, My Sunshine Girl, My Little Miracle, My Reason to Smile, My Happiest Place, My Whole World, My Forever Person, My Dream Come True, My Favourite Notification, My Pretty Angel, My Sweetest Girl, My Everything Girl, Meri Zindagi, Meri Duniya, Meri Mohabbat, Meri Khushi, Meri Pari, Meri Chandni, Chand Ka Tukda, Noor-e-Nazar, Dilruba, Mehbooba, Ma Chérie, Mon Amour, Amore Mio, Mi Amor, Mi Vida, Belle, Bella, Tesoro, My Lady, My Empress, My Eternal Love."],
 
   /* ─────────────── 3. ROTATING WELCOME (dashboard) ─────────────── */
   greetings: [
